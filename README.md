@@ -144,68 +144,118 @@ Open to graduate programs, internships, apprenticeships, trainee, associate, ana
 
 ---
 
+
 ## 🚀 Featured Projects
+
+Selected projects across Artificial Intelligence, Software Engineering, Data Analytics and Enterprise Automation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://subhalakshmi-portfolio.netlify.app">
+<img src="./trustlens-ai.png" width="100%" alt="TrustLens AI"/>
+</a>
+
 ### 🛡️ TrustLens AI
 
 AI-focused project exploring intelligent analysis and practical technology solutions.
 
-**Domain:** Artificial Intelligence
+![AI](https://img.shields.io/badge/Artificial%20Intelligence-2563EB?style=flat-square)
+![GenAI](https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square)
+
+[Explore Project](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/Subha036/FinTech-Loan-Management-System">
+<img src="./fintech.png" width="100%" alt="FinTech Loan Management System"/>
+</a>
 
 ### 🏦 AI & Blockchain FinTech Loan Management System
 
 Machine learning-based loan risk prediction and data-driven financial decision support.
 
-**Domain:** AI / ML / FinTech / Blockchain
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![ML](https://img.shields.io/badge/Machine%20Learning-2563EB?style=flat-square)
+![Blockchain](https://img.shields.io/badge/Blockchain-7C3AED?style=flat-square)
 
-[View Repository](https://github.com/Subha036/FinTech-Loan-Management-System)
+[View Repository](https://github.com/Subha036/FinTech-Loan-Management-System) · [Portfolio](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+<a href="https://subhalakshmi-portfolio.netlify.app">
+<img src="./expense-tracker.png" width="100%" alt="Expense Tracker"/>
+</a>
 
 ### 💰 Expense Tracker Web Application
 
 Full-stack application for managing expenses and monitoring financial activities.
 
-**Domain:** Full Stack Development
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-7C3AED?style=flat-square)
+
+[Explore Project](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://subhalakshmi-portfolio.netlify.app">
+<img src="./employee-management.png" width="100%" alt="Employee Management System"/>
+</a>
 
 ### 👥 Employee Management System
 
 Employee administration, record management and integrated database operations.
 
-**Domain:** Enterprise Web Applications
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+[Explore Project](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://subhalakshmi-portfolio.netlify.app">
+<img src="./data-analytics.png" width="100%" alt="Unified Data Analytics"/>
+</a>
+
 ### 📊 Unified Data Analytics
 
 Data analysis, visualization and business insight generation.
 
-**Domain:** Data Analytics
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Analytics](https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square)
+![Visualization](https://img.shields.io/badge/Visualization-7C3AED?style=flat-square)
+
+[Explore Project](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://subhalakshmi-portfolio.netlify.app">
+<img src="./power-platform.png" width="100%" alt="Enterprise Project Management and Automation"/>
+</a>
 
 ### ⚙️ Intelligent Enterprise Project Management & Business Process Automation
 
 Microsoft Power Platform solution integrating project management, approval workflows, reporting and intelligent automation.
 
-**Domain:** Enterprise Technology / Digital Transformation
+![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=flat-square)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
+![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat-square)
+![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-2563EB?style=flat-square)
+
+[Explore Project](https://subhalakshmi-portfolio.netlify.app)
 
 </td>
 </tr>
